@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="fr-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orignal Rush — la grande course du Québec · the great Quebec race</title>
+<meta name="description" content="Cinq animaux à tuque, 16 cases, un dé à la fois. Mise sur le bon animal, pose ta poutine, et regarde la pile partir en peur. Gratuit, en français et en anglais, de 2 à 8 joueurs.">
+<meta property="og:title" content="Orignal Rush — la grande course du Québec">
+<meta property="og:description" content="Mise sur le bon animal, pose ta poutine, et regarde la pile partir en peur !">
+<meta property="og:image" content="og-image.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0d1f3c">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0d1f3c;--bg2:#132b52;--panel:#17315c;--line:#2b4a85;--gold:#ffd678;--gold2:#ffb62e;--red:#e43830;--ice:#7fd4ff;--txt:#e9f0ff;--mut:#a8bcdd;--r:22px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Poppins,system-ui,sans-serif;color:var(--txt);background:var(--bg);line-height:1.65;overflow-x:hidden}
+img,svg{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:Fredoka,Poppins,sans-serif;line-height:1.1}
+.wrap{width:min(1120px,100% - 32px);margin-inline:auto}
+body[data-lang="fr"] .en{display:none!important}
+body[data-lang="en"] .fr{display:none!important}
+.btn{display:inline-flex;align-items:center;gap:.6em;padding:.95em 1.8em;border-radius:999px;font-weight:600;text-decoration:none;border:0;cursor:pointer;font-size:1.02rem;transition:transform .15s,box-shadow .15s}
+.btn-gold{background:linear-gradient(180deg,#ffe49a,var(--gold2));color:#2a1a00;box-shadow:0 0 0 3px #ffefc0 inset,0 10px 30px rgba(255,182,46,.35)}
+.btn-ghost{background:rgba(255,255,255,.07);color:var(--txt);box-shadow:0 0 0 2px var(--line) inset}
+.btn:hover{transform:translateY(-3px)}
+header{position:sticky;top:0;z-index:50;background:rgba(13,31,60,.85);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:66px;gap:14px}
+.logo{display:flex;align-items:center;gap:.55rem;font-family:Fredoka;font-weight:700;font-size:1.35rem;text-decoration:none;color:var(--gold)}
+.logo img{width:38px;height:38px;border-radius:10px}
+.nav ul{display:flex;gap:1.6rem;list-style:none;font-weight:500;font-size:.95rem}
+.nav ul a{text-decoration:none;color:var(--mut)}.nav ul a:hover{color:var(--gold)}
+.lang{display:flex;gap:6px}
+.lang button{font:600 .82rem Poppins;border:1px solid var(--line);background:transparent;border-radius:999px;padding:.3em .85em;cursor:pointer;color:var(--txt)}
+body[data-lang="fr"] .lang .b-fr,body[data-lang="en"] .lang .b-en{background:var(--gold);color:#2a1a00;border-color:var(--gold)}
+@media (max-width:760px){.nav ul{display:none}}
+.hero{position:relative;padding:70px 0 90px;overflow:hidden;background:radial-gradient(900px 500px at 75% 30%,rgba(127,212,255,.16),transparent 60%),radial-gradient(700px 500px at 10% 90%,rgba(228,56,48,.15),transparent 60%),linear-gradient(180deg,#132b52,#0d1f3c)}
+.hero .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:center}
+.hero h1{font-size:clamp(2.5rem,6vw,4.4rem);color:var(--gold);text-shadow:0 0 30px rgba(255,214,120,.35);margin-bottom:.25em}
+.wordmark{width:min(520px,100%);filter:drop-shadow(0 10px 28px rgba(0,0,0,.45))}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.hero .lead{font-size:1.2rem;color:var(--mut);max-width:30em}
+.cta{display:flex;flex-wrap:wrap;gap:14px;margin:28px 0 14px}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags span{border:1px solid var(--line);border-radius:999px;padding:.25em .9em;font-size:.85rem;color:var(--mut);background:rgba(255,255,255,.04)}
+.board{background:linear-gradient(160deg,var(--panel),#102b4f);border:2px solid var(--line);border-radius:32px;padding:18px;box-shadow:0 0 60px rgba(127,212,255,.18),0 30px 60px rgba(0,0,0,.4);transform:rotate(-1.5deg)}
+@media (max-width:860px){.hero .grid{grid-template-columns:1fr;text-align:center}.hero .lead{margin:auto}.cta,.tags{justify-content:center}.board{max-width:420px;margin:auto}}
+section{padding:84px 0}
+.head{text-align:center;max-width:760px;margin:0 auto 46px}
+.head h2{font-size:clamp(1.9rem,4vw,2.8rem);margin-bottom:.3em;color:var(--gold)}
+.head p{color:var(--mut);font-size:1.05rem}
+.alt{background:var(--bg2)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.step{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:24px;text-align:center}
+.step .fig{background:#0d1f3c;border-radius:16px;padding:10px;margin-bottom:16px}
+.step .fig svg{width:min(190px,100%);margin:auto}
+.step .n{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--gold);color:#2a1a00;font-family:Fredoka;font-weight:700;margin-bottom:8px}
+.step h3{font-size:1.25rem;margin-bottom:.3em}.step p{color:var(--mut);font-size:.96rem}
+@media (max-width:900px){.steps{grid-template-columns:1fr}}
+.anims{display:grid;grid-template-columns:repeat(5,1fr);gap:18px}
+.ac{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:18px 10px;text-align:center}
+.ac .acw{display:grid;place-items:center;margin-bottom:10px}
+.ac b{font-family:Fredoka;font-size:1.05rem;color:var(--txt)}
+@media (max-width:760px){.anims{grid-template-columns:repeat(3,1fr)}}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.lay{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:26px}
+.lay .fig{background:#0d1f3c;border-radius:16px;padding:14px;margin-bottom:16px}
+.lay h3{font-size:1.3rem;color:var(--gold);margin-bottom:.35em}
+.lay p{color:var(--mut)}
+@media (max-width:900px){.two{grid-template-columns:1fr}}
+.rules{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:34px}
+.rules div{border:1px solid var(--line);border-radius:18px;padding:18px;text-align:center;background:rgba(255,255,255,.03)}
+.rules b{display:block;font-family:Fredoka;font-size:2.2rem;color:var(--ice)}
+.rules span{color:var(--mut);font-size:.92rem}
+@media (max-width:900px){.rules{grid-template-columns:repeat(2,1fr)}}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:26px}
+.card h3{font-size:1.3rem;margin-bottom:.35em;color:var(--gold)}.card p{color:var(--mut)}
+.card .ic{font-size:2rem;margin-bottom:8px}
+@media (max-width:900px){.cards{grid-template-columns:1fr}}
+.studio{text-align:center;background:linear-gradient(180deg,var(--bg2),#081629)}
+.studio p{max-width:38em;margin:10px auto 24px;color:var(--mut)}
+.studio h2{color:var(--gold);font-size:2rem}
+footer{background:#071326;color:var(--mut);padding:26px 0;text-align:center;font-size:.9rem}
+footer a{color:var(--gold)}
+</style>
+</head>
+<body data-lang="fr">
+<header><div class="wrap nav">
+  <a class="logo" href="#"><img src="icon-192.png" alt="">Orignal Rush</a>
+  <ul>
+    <li><a href="#jeu"><span class="fr">Comment jouer</span><span class="en">How to play</span></a></li>
+    <li><a href="#animaux"><span class="fr">Les animaux</span><span class="en">The animals</span></a></li>
+    <li><a href="#table"><span class="fr">Sur une table</span><span class="en">On a table</span></a></li>
+  </ul>
+  <div class="lang"><button class="b-fr" onclick="setLang('fr')">FR</button><button class="b-en" onclick="setLang('en')">EN</button></div>
+</div></header>
+
+<div class="hero"><div class="wrap grid">
+  <div>
+    <h1><img src="img/logo.png" alt="Orignal Rush" class="wordmark"><span class="sr">Orignal Rush</span></h1>
+    <p class="lead fr">Cinq animaux à tuque, seize cases, un dé à la fois. Mise sur le bon, pose ta poutine, et regarde la pile partir en peur !</p>
+    <p class="lead en">Five animals in tuques, sixteen spaces, one die at a time. Bet on the right one, drop your poutine, and watch the whole stack take off!</p>
+    <div class="cta">
+      <a class="btn btn-gold" href="jouer/"><span class="fr">Jouer maintenant</span><span class="en">Play now</span></a>
+      <a class="btn btn-ghost" href="#jeu"><span class="fr">Comment ça marche</span><span class="en">How it works</span></a>
+    </div>
+    <div class="tags fr"><span>Gratuit</span><span>2 à 8 joueurs</span><span>Sans compte</span><span>Sans publicité</span><span>FR · EN</span></div>
+    <div class="tags en"><span>Free</span><span>2 to 8 players</span><span>No account</span><span>No ads</span><span>FR · EN</span></div>
+  </div>
+  <div class="board"><svg viewBox="0 0 440 240" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b3a6b"/><stop offset="1" stop-color="#102b4f"/></linearGradient></defs><rect x="14" y="14" width="62" height="46" rx="10" fill="hsl(190 42% 34%)" stroke="#0d1f3c" stroke-width="3"/><rect x="82" y="14" width="62" height="46" rx="10" fill="hsl(213 42% 34%)" stroke="#0d1f3c" stroke-width="3"/><rect x="150" y="14" width="62" height="46" rx="10" fill="hsl(236 42% 34%)" stroke="#0d1f3c" stroke-width="3"/><rect x="218" y="14" width="62" height="46" rx="10" fill="hsl(259 42% 34%)" stroke="#0d1f3c" stroke-width="3"/><rect x="286" y="14" width="62" height="46" rx="10" fill="hsl(282 42% 34%)" stroke="#0d1f3c" stroke-width="3"/><rect x="354" y="14" width="62" height="46" rx="10" fill="hsl(305 42% 34%)" stroke="#0d1f3c" stroke-width="3"/><rect x="354" y="66" width="62" height="46" rx="10" fill="hsl(328 42% 34%)" stroke="#0d1f3c" stroke-width="3"/><rect x="354" y="118" width="62" height="46" rx="10" fill="hsl(351 42% 34%)" stroke="#0d1f3c" stroke-width="3"/><rect x="354" y="170" width="62" height="46" rx="10" fill="hsl(14 42% 34%)" stroke="#0d1f3c" stroke-width="3"/><rect x="286" y="170" width="62" height="46" rx="10" fill="hsl(37 42% 34%)" stroke="#0d1f3c" stroke-width="3"/><rect x="218" y="170" width="62" height="46" rx="10" fill="hsl(60 42% 34%)" stroke="#0d1f3c" stroke-width="3"/><rect x="150" y="170" width="62" height="46" rx="10" fill="hsl(83 42% 34%)" stroke="#0d1f3c" stroke-width="3"/><rect x="82" y="170" width="62" height="46" rx="10" fill="hsl(106 42% 34%)" stroke="#0d1f3c" stroke-width="3"/><rect x="14" y="170" width="62" height="46" rx="10" fill="hsl(129 42% 34%)" stroke="#0d1f3c" stroke-width="3"/><rect x="14" y="118" width="62" height="46" rx="10" fill="hsl(152 42% 34%)" stroke="#0d1f3c" stroke-width="3"/><rect x="14" y="66" width="62" height="46" rx="10" fill="hsl(175 42% 34%)" stroke="#0d1f3c" stroke-width="3"/><rect x="5" y="14.0" width="7" height="7.7" fill="#fff"/><rect x="5" y="21.7" width="7" height="7.7" fill="#0d1f3c"/><rect x="5" y="29.3" width="7" height="7.7" fill="#fff"/><rect x="5" y="37.0" width="7" height="7.7" fill="#0d1f3c"/><rect x="5" y="44.7" width="7" height="7.7" fill="#fff"/><rect x="5" y="52.3" width="7" height="7.7" fill="#0d1f3c"/><rect x="150" y="92" width="150" height="62" rx="14" fill="#0d1f3c" opacity=".55"/><rect x="160" y="104" width="34" height="38" rx="7" fill="#9aa3b2" stroke="#0d1f3c" stroke-width="2"/><rect x="206" y="106" width="26" height="26" rx="5.7" fill="#e43830" stroke="rgba(0,0,0,.35)" stroke-width="2"/><circle cx="219.0" cy="119.0" r="2.6" fill="#1e1e28"/><rect x="238" y="106" width="26" height="26" rx="5.7" fill="#3a78f0" stroke="rgba(0,0,0,.35)" stroke-width="2"/><circle cx="245.0" cy="113.0" r="2.6" fill="#1e1e28"/><circle cx="257.0" cy="125.0" r="2.6" fill="#1e1e28"/><rect x="270" y="106" width="26" height="26" rx="5.7" fill="#30b25a" stroke="rgba(0,0,0,.35)" stroke-width="2"/><circle cx="277.0" cy="113.0" r="2.6" fill="#1e1e28"/><circle cx="283.0" cy="119.0" r="2.6" fill="#1e1e28"/><circle cx="289.0" cy="125.0" r="2.6" fill="#1e1e28"/><ellipse cx="181.0" cy="212.0" rx="15.6" ry="2.8" fill="rgba(0,0,0,.3)"/><rect x="167.2" y="186.2" width="27.6" height="23.0" rx="9.2" fill="#282c38"/><rect x="167.2" y="194.5" width="27.6" height="5.1" fill="#fac824"/><circle cx="181.0" cy="180.7" r="9.7" fill="#282c38"/><path d="M171.3 177.5 a9.7 9.7 0 0 1 19.3 0 z" fill="#fac824"/><circle cx="181.0" cy="167.4" r="2.5" fill="#fff"/><circle cx="184.7" cy="181.2" r="2.3" fill="#fff"/><circle cx="185.1" cy="181.2" r="1.1" fill="#1a1a1a"/><ellipse cx="184.0" cy="185.0" rx="15.6" ry="2.8" fill="rgba(0,0,0,.3)"/><rect x="170.2" y="159.2" width="27.6" height="23.0" rx="9.2" fill="#966438"/><rect x="170.2" y="167.5" width="27.6" height="5.1" fill="#3a78f0"/><ellipse cx="199.6" cy="180.4" rx="6.9" ry="2.3" fill="#46301e"/><circle cx="184.0" cy="153.7" r="9.7" fill="#966438"/><path d="M174.3 150.5 a9.7 9.7 0 0 1 19.3 0 z" fill="#3a78f0"/><circle cx="184.0" cy="140.4" r="2.5" fill="#fff"/><circle cx="187.7" cy="154.2" r="2.3" fill="#fff"/><circle cx="188.1" cy="154.2" r="1.1" fill="#1a1a1a"/><ellipse cx="187.0" cy="158.0" rx="15.6" ry="2.8" fill="rgba(0,0,0,.3)"/><rect x="173.2" y="132.2" width="27.6" height="23.0" rx="9.2" fill="#784e2c"/><rect x="173.2" y="140.5" width="27.6" height="5.1" fill="#e43830"/><path d="M180.1 119.4 L172.7 108.3" stroke="#d2be96" stroke-width="2.1" stroke-linecap="round"/><path d="M193.9 119.4 L201.3 108.3" stroke="#d2be96" stroke-width="2.1" stroke-linecap="round"/><circle cx="187.0" cy="126.7" r="9.7" fill="#784e2c"/><path d="M177.3 123.5 a9.7 9.7 0 0 1 19.3 0 z" fill="#e43830"/><circle cx="187.0" cy="113.4" r="2.5" fill="#fff"/><circle cx="190.7" cy="127.2" r="2.3" fill="#fff"/><circle cx="191.1" cy="127.2" r="1.1" fill="#1a1a1a"/></svg></div>
+</div></div>
+
+<section id="jeu"><div class="wrap">
+  <div class="head">
+    <h2 class="fr">Une seule action par tour</h2><h2 class="en">One action per turn</h2>
+    <p class="fr">C'est tout ce que tu as. Le reste, c'est du flair — et un peu de chance.</p>
+    <p class="en">That is all you get. The rest is instinct — and a bit of luck.</p>
+  </div>
+  <div class="steps">
+    <div class="step"><div class="fig"><svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="22" y="74" width="52" height="60" rx="12" fill="#9aa3b2" stroke="#0d1f3c" stroke-width="3"/><rect x="32" y="88" width="32" height="20" rx="6" fill="#55606f"/><rect x="92" y="82" width="30" height="30" rx="6.6" fill="#e43830" stroke="rgba(0,0,0,.35)" stroke-width="2"/><circle cx="107.0" cy="97.0" r="3.0" fill="#1e1e28"/><rect x="128" y="98" width="30" height="30" rx="6.6" fill="#3a78f0" stroke="rgba(0,0,0,.35)" stroke-width="2"/><circle cx="136.1" cy="106.1" r="3.0" fill="#1e1e28"/><circle cx="149.9" cy="119.9" r="3.0" fill="#1e1e28"/><rect x="164" y="82" width="30" height="30" rx="6.6" fill="#30b25a" stroke="rgba(0,0,0,.35)" stroke-width="2"/><circle cx="172.1" cy="90.1" r="3.0" fill="#1e1e28"/><circle cx="179.0" cy="97.0" r="3.0" fill="#1e1e28"/><circle cx="185.9" cy="103.9" r="3.0" fill="#1e1e28"/></svg></div><div class="n">1</div>
+      <h3 class="fr">Pige un dé</h3><h3 class="en">Draw a die</h3>
+      <p class="fr">Un animal au hasard sort de la chaudière et avance de 1 à 3 cases. Tu empoches 1 $ juste pour l'avoir lancé.</p>
+      <p class="en">A random animal comes out of the sap bucket and moves 1 to 3 spaces. You pocket $1 just for rolling.</p></div>
+    <div class="step"><div class="fig"><svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="18" y="150" width="164" height="38" rx="10" fill="#1b3a6b" stroke="#0d1f3c" stroke-width="3"/><ellipse cx="100.0" cy="180.0" rx="19.7" ry="3.5" fill="rgba(0,0,0,.3)"/><rect x="82.6" y="147.5" width="34.8" height="29.0" rx="11.6" fill="#96969a"/><rect x="82.6" y="158.0" width="34.8" height="6.4" fill="#30b25a"/><path d="M91.3 131.3 L82.0 117.4" stroke="#d2be96" stroke-width="2.6" stroke-linecap="round"/><path d="M108.7 131.3 L118.0 117.4" stroke="#d2be96" stroke-width="2.6" stroke-linecap="round"/><circle cx="100.0" cy="140.6" r="12.2" fill="#96969a"/><path d="M87.8 136.5 a12.2 12.2 0 0 1 24.4 0 z" fill="#30b25a"/><circle cx="100.0" cy="123.7" r="3.2" fill="#fff"/><circle cx="104.6" cy="141.1" r="2.9" fill="#fff"/><circle cx="105.2" cy="141.1" r="1.4" fill="#1a1a1a"/><ellipse cx="104.0" cy="146.0" rx="19.7" ry="3.5" fill="rgba(0,0,0,.3)"/><rect x="86.6" y="113.5" width="34.8" height="29.0" rx="11.6" fill="#221e26"/><rect x="86.6" y="124.0" width="34.8" height="6.4" fill="#f4f4f4"/><rect x="101.1" y="113.5" width="5.8" height="10.4" fill="#fff"/><circle cx="104.0" cy="106.6" r="12.2" fill="#221e26"/><path d="M91.8 102.5 a12.2 12.2 0 0 1 24.4 0 z" fill="#f4f4f4"/><circle cx="104.0" cy="89.7" r="3.2" fill="#fff"/><circle cx="108.6" cy="107.1" r="2.9" fill="#fff"/><circle cx="109.2" cy="107.1" r="1.4" fill="#1a1a1a"/><ellipse cx="108.0" cy="112.0" rx="19.7" ry="3.5" fill="rgba(0,0,0,.3)"/><rect x="90.6" y="79.5" width="34.8" height="29.0" rx="11.6" fill="#784e2c"/><rect x="90.6" y="90.0" width="34.8" height="6.4" fill="#e43830"/><path d="M99.3 63.3 L90.0 49.4" stroke="#d2be96" stroke-width="2.6" stroke-linecap="round"/><path d="M116.7 63.3 L126.0 49.4" stroke="#d2be96" stroke-width="2.6" stroke-linecap="round"/><circle cx="108.0" cy="72.6" r="12.2" fill="#784e2c"/><path d="M95.8 68.5 a12.2 12.2 0 0 1 24.4 0 z" fill="#e43830"/><circle cx="108.0" cy="55.7" r="3.2" fill="#fff"/><circle cx="112.6" cy="73.1" r="2.9" fill="#fff"/><circle cx="113.2" cy="73.1" r="1.4" fill="#1a1a1a"/></svg></div><div class="n">2</div>
+      <h3 class="fr">La pile embarque</h3><h3 class="en">The stack hitches a ride</h3>
+      <p class="fr">Quand un animal en rejoint un autre, il lui monte sur le dos. Celui du dessous avance : tout le monde avance avec lui.</p>
+      <p class="en">When an animal catches up with another, it climbs on its back. When the one below moves, everyone on top rides along.</p></div>
+    <div class="step"><div class="fig"><svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="16" y="62" width="52" height="72" rx="12" fill="#e43830" stroke="#0d1f3c" stroke-width="3"/><text x="42" y="112" font-family="Fredoka,sans-serif" font-size="40" font-weight="700" fill="#1e1e28" text-anchor="middle">5</text><rect x="76" y="62" width="52" height="72" rx="12" fill="#3a78f0" stroke="#0d1f3c" stroke-width="3"/><text x="102" y="112" font-family="Fredoka,sans-serif" font-size="40" font-weight="700" fill="#1e1e28" text-anchor="middle">3</text><rect x="136" y="62" width="52" height="72" rx="12" fill="#30b25a" stroke="#0d1f3c" stroke-width="3"/><text x="162" y="112" font-family="Fredoka,sans-serif" font-size="40" font-weight="700" fill="#1e1e28" text-anchor="middle">2</text></svg></div><div class="n">3</div>
+      <h3 class="fr">Mise au bon moment</h3><h3 class="en">Bet at the right moment</h3>
+      <p class="fr">Prends une tuile d'étape (5, 3 ou 2 $), ou parie en secret sur le gagnant et le dernier de la course. Le plus de piasses gagne.</p>
+      <p class="en">Grab a leg tile ($5, $3 or $2), or secretly bet on the overall winner and loser. Most money wins.</p></div>
+  </div>
+  <div class="rules">
+    <div><b>16</b><span class="fr">cases du Québec</span><span class="en">Quebec spaces</span></div>
+    <div><b>5</b><span class="fr">animaux à tuque</span><span class="en">animals in tuques</span></div>
+    <div><b>2-8</b><span class="fr">joueurs, humains ou robots</span><span class="en">players, human or bot</span></div>
+    <div><b>1</b><span class="fr">action par tour</span><span class="en">action per turn</span></div>
+  </div>
+</div></section>
+
+<section id="animaux" class="alt"><div class="wrap">
+  <div class="head">
+    <h2 class="fr">Sur qui tu mises ?</h2><h2 class="en">Who are you backing?</h2>
+    <p class="fr">Chacun garde sa couleur du début à la fin, pour que tu retrouves le tien d'un coup d'œil, de n'importe quelle place autour de la table.</p>
+    <p class="en">Each one keeps its colour from start to finish, so you can spot yours at a glance from any seat around the table.</p>
+  </div>
+  <div class="anims"><div class="ac"><div class="acw"><svg viewBox="0 0 120 120" width="110" height="110" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="60" cy="60" r="54" fill="#e43830" stroke="rgba(0,0,0,.45)" stroke-width="4.9"/><circle cx="60" cy="60" r="36.7" fill="#784e2c"/><path d="M41.6 43.8 L15.7 20.0" stroke="#d2be96" stroke-width="5.9" stroke-linecap="round" fill="none"/><path d="M15.7 20.0 l-10.8 -1.1" stroke="#d2be96" stroke-width="4.9" stroke-linecap="round" fill="none"/><path d="M78.4 43.8 L104.3 20.0" stroke="#d2be96" stroke-width="5.9" stroke-linecap="round" fill="none"/><path d="M104.3 20.0 l10.8 -1.1" stroke="#d2be96" stroke-width="4.9" stroke-linecap="round" fill="none"/><path d="M31.9 41.6 a28.1 28.1 0 0 1 56.2 0 z" fill="#e43830" stroke="rgba(0,0,0,.35)" stroke-width="2.7"/><circle cx="60" cy="28.7" r="7.0" fill="#fff"/><circle cx="48.1" cy="54.6" r="6.5" fill="#fff"/><circle cx="48.1" cy="54.6" r="3.2" fill="#1a1a1a"/><circle cx="71.9" cy="54.6" r="6.5" fill="#fff"/><circle cx="71.9" cy="54.6" r="3.2" fill="#1a1a1a"/></svg></div><b class="fr">Orignal</b><b class="en">Moose</b></div><div class="ac"><div class="acw"><svg viewBox="0 0 120 120" width="110" height="110" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="60" cy="60" r="54" fill="#3a78f0" stroke="rgba(0,0,0,.45)" stroke-width="4.9"/><circle cx="60" cy="60" r="36.7" fill="#966438"/><path d="M31.9 41.6 a28.1 28.1 0 0 1 56.2 0 z" fill="#3a78f0" stroke="rgba(0,0,0,.35)" stroke-width="2.7"/><circle cx="60" cy="28.7" r="7.0" fill="#fff"/><circle cx="48.1" cy="54.6" r="6.5" fill="#fff"/><circle cx="48.1" cy="54.6" r="3.2" fill="#1a1a1a"/><circle cx="71.9" cy="54.6" r="6.5" fill="#fff"/><circle cx="71.9" cy="54.6" r="3.2" fill="#1a1a1a"/></svg></div><b class="fr">Castor</b><b class="en">Beaver</b></div><div class="ac"><div class="acw"><svg viewBox="0 0 120 120" width="110" height="110" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="60" cy="60" r="54" fill="#30b25a" stroke="rgba(0,0,0,.45)" stroke-width="4.9"/><circle cx="60" cy="60" r="36.7" fill="#96969a"/><path d="M41.6 43.8 L15.7 20.0" stroke="#d2be96" stroke-width="5.9" stroke-linecap="round" fill="none"/><path d="M15.7 20.0 l-10.8 -1.1" stroke="#d2be96" stroke-width="4.9" stroke-linecap="round" fill="none"/><path d="M78.4 43.8 L104.3 20.0" stroke="#d2be96" stroke-width="5.9" stroke-linecap="round" fill="none"/><path d="M104.3 20.0 l10.8 -1.1" stroke="#d2be96" stroke-width="4.9" stroke-linecap="round" fill="none"/><path d="M31.9 41.6 a28.1 28.1 0 0 1 56.2 0 z" fill="#30b25a" stroke="rgba(0,0,0,.35)" stroke-width="2.7"/><circle cx="60" cy="28.7" r="7.0" fill="#fff"/><circle cx="48.1" cy="54.6" r="6.5" fill="#fff"/><circle cx="48.1" cy="54.6" r="3.2" fill="#1a1a1a"/><circle cx="71.9" cy="54.6" r="6.5" fill="#fff"/><circle cx="71.9" cy="54.6" r="3.2" fill="#1a1a1a"/></svg></div><b class="fr">Caribou</b><b class="en">Caribou</b></div><div class="ac"><div class="acw"><svg viewBox="0 0 120 120" width="110" height="110" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="60" cy="60" r="54" fill="#fac824" stroke="rgba(0,0,0,.45)" stroke-width="4.9"/><circle cx="60" cy="60" r="36.7" fill="#282c38"/><path d="M60.0 74.0 l-6.5 16.2 l13.0 0 z" fill="#f0c020"/><path d="M31.9 41.6 a28.1 28.1 0 0 1 56.2 0 z" fill="#fac824" stroke="rgba(0,0,0,.35)" stroke-width="2.7"/><circle cx="60" cy="28.7" r="7.0" fill="#fff"/><circle cx="48.1" cy="54.6" r="6.5" fill="#fff"/><circle cx="48.1" cy="54.6" r="3.2" fill="#1a1a1a"/><circle cx="71.9" cy="54.6" r="6.5" fill="#fff"/><circle cx="71.9" cy="54.6" r="3.2" fill="#1a1a1a"/></svg></div><b class="fr">Huard</b><b class="en">Loon</b></div><div class="ac"><div class="acw"><svg viewBox="0 0 120 120" width="110" height="110" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="60" cy="60" r="54" fill="#f4f4f4" stroke="rgba(0,0,0,.45)" stroke-width="4.9"/><circle cx="60" cy="60" r="36.7" fill="#221e26"/><rect x="54.6" y="23.3" width="10.8" height="73.4" fill="#fff" rx="5.4"/><path d="M31.9 41.6 a28.1 28.1 0 0 1 56.2 0 z" fill="#f4f4f4" stroke="rgba(0,0,0,.35)" stroke-width="2.7"/><circle cx="60" cy="28.7" r="7.0" fill="#fff"/><circle cx="48.1" cy="54.6" r="6.5" fill="#fff"/><circle cx="48.1" cy="54.6" r="3.2" fill="#1a1a1a"/><circle cx="71.9" cy="54.6" r="6.5" fill="#fff"/><circle cx="71.9" cy="54.6" r="3.2" fill="#1a1a1a"/></svg></div><b class="fr">Mouffette</b><b class="en">Skunk</b></div></div>
+</div></section>
+
+<section id="table"><div class="wrap">
+  <div class="head">
+    <h2 class="fr">Sur un écran, ou à plat sur la table</h2><h2 class="en">On a screen, or flat on the table</h2>
+    <p class="fr">Le même jeu, deux dispositions. Tu choisis dans les options.</p>
+    <p class="en">The same game, two layouts. You pick in the options.</p>
+  </div>
+  <div class="two">
+    <div class="lay"><div class="fig"><svg viewBox="0 0 260 170" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="6" y="6" width="248" height="158" rx="12" fill="#0d1f3c" stroke="#2b4a85" stroke-width="3"/><rect x="16" y="26" width="140" height="92" rx="8" fill="#1b3a6b" stroke="#2b4a85" stroke-width="2"/><rect x="166" y="26" width="78" height="92" rx="8" fill="#17315c" stroke="#2b4a85" stroke-width="2"/><rect x="16" y="128" width="30" height="28" rx="5" fill="#ff785a" opacity=".9"/><rect x="52" y="128" width="30" height="28" rx="5" fill="#5aaaff" opacity=".9"/><rect x="88" y="128" width="30" height="28" rx="5" fill="#78dc78" opacity=".9"/><rect x="124" y="128" width="30" height="28" rx="5" fill="#ffd250" opacity=".9"/></svg></div>
+      <h3 class="fr">Écran</h3><h3 class="en">Screen</h3>
+      <p class="fr">Téléviseur, ordinateur ou navigateur : la piste à gauche, tes actions à droite, tout le monde regarde dans le même sens.</p>
+      <p class="en">TV, computer or browser: the track on the left, your actions on the right, everyone looking at it the same way up.</p></div>
+    <div class="lay"><div class="fig"><svg viewBox="0 0 260 170" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="6" y="6" width="248" height="158" rx="12" fill="#0d1f3c" stroke="#2b4a85" stroke-width="3"/><rect x="54" y="38" width="152" height="94" rx="8" fill="#1b3a6b" stroke="#2b4a85" stroke-width="2"/><rect x="92" y="62" width="76" height="46" rx="6" fill="#102b4f"/><rect x="84" y="12" width="92" height="18" rx="5" fill="#ff785a" opacity=".9"/><rect x="84" y="140" width="92" height="18" rx="5" fill="#5aaaff" opacity=".9"/><rect x="14" y="56" width="18" height="58" rx="5" fill="#78dc78" opacity=".9"/><rect x="228" y="56" width="18" height="58" rx="5" fill="#ffd250" opacity=".9"/><circle cx="130" cy="21" r="5" fill="#0d1f3c" opacity=".55"/><circle cx="130" cy="149" r="5" fill="#0d1f3c" opacity=".55"/><circle cx="23" cy="85" r="5" fill="#0d1f3c" opacity=".55"/><circle cx="237" cy="85" r="5" fill="#0d1f3c" opacity=".55"/></svg></div>
+      <h3 class="fr">Table</h3><h3 class="en">Table</h3>
+      <p class="fr">Sur un écran posé à plat, chacun s'assoit où il veut : sa carte est tournée vers lui, et le panneau d'action pivote vers celui dont c'est le tour.</p>
+      <p class="en">On a screen laid flat, everyone sits wherever they like: their card faces them, and the action panel swivels to whoever's turn it is.</p></div>
+  </div>
+</div></section>
+
+<section class="alt"><div class="wrap">
+  <div class="head"><h2 class="fr">Les coups bas</h2><h2 class="en">The dirty tricks</h2>
+    <p class="fr">Une tuile par joueur, posée sur la piste. Elle rapporte 1 $ chaque fois qu'un animal lui tombe dessus.</p>
+    <p class="en">One tile per player, placed on the track. It earns you $1 every time an animal lands on it.</p></div>
+  <div class="cards">
+    <div class="card"><div class="ic">🍟</div><h3 class="fr">La poutine</h3><h3 class="en">The poutine</h3>
+      <p class="fr">L'animal s'arrête, mange, repart d'une case de plus — et grimpe sur le dessus de la pile.</p>
+      <p class="en">The animal stops, eats, moves one more space — and climbs on top of the stack.</p></div>
+    <div class="card"><div class="ic">🕳️</div><h3 class="fr">Le nid-de-poule</h3><h3 class="en">The pothole</h3>
+      <p class="fr">L'animal recule d'une case et se retrouve <em>sous</em> la pile. Bonne chance pour ressortir.</p>
+      <p class="en">The animal backs up one space and ends up <em>under</em> the stack. Good luck getting out.</p></div>
+    <div class="card"><div class="ic">💰</div><h3 class="fr">Les piasses</h3><h3 class="en">The money</h3>
+      <p class="fr">Tout se compte en piasses : les dés, les étapes, les paris. À la fin, le plus riche gagne, pas le plus rapide.</p>
+      <p class="en">Everything is counted in dollars: dice, legs, bets. At the end, the richest wins, not the fastest.</p></div>
+  </div>
+</div></section>
+
+<section class="studio"><div class="wrap">
+  <h2>Xalibur Games</h2>
+  <p class="fr">Un petit studio du Québec. Orignal Rush est gratuit, sans compte, sans publicité et sans pistage — juste le jeu.</p>
+  <p class="en">A small studio from Quebec. Orignal Rush is free, with no account, no ads and no tracking — just the game.</p>
+  <a class="btn btn-ghost" href="https://xalibur.cc">xalibur.cc</a>
+</div></section>
+
+<footer><div class="wrap">© 2026 Xalibur Games · <a href="confidentialite.html"><span class="fr">Confidentialité</span><span class="en">Privacy</span></a></div></footer>
+<script>
+function setLang(l){document.body.dataset.lang=l;document.documentElement.lang=(l==="fr"?"fr-CA":"en");try{localStorage.setItem("lang",l)}catch(e){}}
+(function(){var l=null;try{l=localStorage.getItem("lang")}catch(e){}if(!l)l=((navigator.language||"fr").toLowerCase().indexOf("en")===0)?"en":"fr";setLang(l)})();
+</script>
+</body></html>
