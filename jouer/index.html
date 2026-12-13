@@ -73,7 +73,7 @@ canvas#canvas{position:fixed!important;top:0!important;left:0!important;right:0!
   document.addEventListener("pointerdown",function(){try{cv.focus({preventScroll:true});}catch(e){}});
   // Charge le jeu (le nom du script ne change pas d'un export à l'autre)
   var s=document.createElement("script");
-  s.src="html5game/MatchStix.js?v="+Date.now();
+  s.src="html5game/OrignalRush.js?v="+Date.now();
   s.onload=function(){ if(typeof GameMaker_Init==="function")GameMaker_Init(); };
   s.onerror=function(){document.getElementById("txt-charge").textContent="Erreur de chargement · Load error";};
   document.body.appendChild(s);
